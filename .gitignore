@@ -1,0 +1,31 @@
+.env.local
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+
+# Local runtime data
+.workflow_data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/src/**/*.js
+
+# Local assistant/session metadata
+.agents/
+.codex/
+
+# Large local artifacts and design/source bundles
+*.tar
+*.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
